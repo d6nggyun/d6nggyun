@@ -1,10 +1,12 @@
-
-
-<div align="start">
-<h3>안녕하세요, 서버 개발자 김동균입니다.</h3>
-
-> 이유와 근거를 찾는 과정을 즐깁니다. <Br>
+[![My Skills](https://skillicons.dev/icons?i=java,spring,mysql,redis,docker,aws&theme=dark)](https://skillicons.dev)
 
 <br>
 
-[![My Skills](https://skillicons.dev/icons?i=java,spring,mysql,redis,docker,aws&theme=dark)](https://skillicons.dev)
+<p>
+  <a href="https://velog.io/@d6nggyun/Kafka">
+    <img src="https://velog-readme-stats.vercel.app/api?name=d6nggyun&tag=kafka" width="49%"/>
+  </a>
+  <a href="https://velog.io/@d6nggyun/RabbitMQ">
+    <img src="https://velog-readme-stats.vercel.app/api?name=d6nggyun&tag=rabbitmq" width="49%"/>
+  </a>
+</p>
