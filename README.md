@@ -1,8 +1,4 @@
-<p>
-  <a href="https://velog.io/@d6nggyun/Kafka">
-    <img src="https://velog-readme-stats.vercel.app/api?name=d6nggyun&tag=kafka" width="49%"/>
-  </a>
-  <a href="https://velog.io/@d6nggyun/RabbitMQ">
-    <img src="https://velog-readme-stats.vercel.app/api?name=d6nggyun&tag=rabbitmq" width="49%"/>
-  </a>
+<p align="center">
+  <a href="https://velog.io/@d6nggyun/Kafka"><img src="./assets/velog-kafka.svg" width="49%" alt="Kafka 정리 글"/></a>
+  <a href="https://velog.io/@d6nggyun/RabbitMQ"><img src="./assets/velog-rabbitmq.svg" width="49%" alt="RabbitMQ 정리 글"/></a>
 </p>
