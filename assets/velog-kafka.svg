@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="164" viewBox="0 0 450 164" role="img" aria-label="Kafka - d6nggyun.log">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Segoe UI','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif}
+.bg{fill:#fff;stroke:#d0d7de}.title{fill:#212529;font-size:20px;font-weight:700}
+.desc{fill:#495057;font-size:13px}.meta{fill:#6b7280;font-size:12px}
+.chip{fill:#f1f3f5}.tag{fill:#087f5b;font-size:12px;font-weight:500}
+@media (prefers-color-scheme:dark){
+.bg{fill:#1e1e1e;stroke:#30363d}.title{fill:#ececec}.desc{fill:#d9d9d9}.meta{fill:#a0a0a0}.chip{fill:#2e2e2e}.tag{fill:#96f2d7}}
+</style>
+<rect class="bg" x=".5" y=".5" width="449" height="163" rx="8"/>
+<text class="title" x="24" y="42">Kafka</text>
+<text class="meta" x="426" y="40" text-anchor="end">d6nggyun.log</text>
+<text class="desc" x="24" y="76">Kafka는 이벤트 스트리밍 플랫폼입니다.</text>
+<text class="desc" x="24" y="97">구성 요소, 기본 동작 흐름 등을 정리했습니다.</text>
+<rect class="chip" x="24" y="118" width="56" height="24" rx="12"/><text class="tag" x="52" y="134.5" text-anchor="middle">kafka</text>
+<rect class="chip" x="88" y="118" width="74" height="24" rx="12"/><text class="tag" x="125" y="134.5" text-anchor="middle">메시지 큐</text>
+<rect class="chip" x="170" y="118" width="60" height="24" rx="12"/><text class="tag" x="200" y="134.5" text-anchor="middle">스터디</text>
+<text class="meta" x="426" y="134.5" text-anchor="end">2026.10.22</text>
+</svg>
